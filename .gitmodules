@@ -1,0 +1,3 @@
+[submodule "vendor"]
+	path = vendor
+	url = https://github.com/dyna-robotics/dyna_robot_description.git
